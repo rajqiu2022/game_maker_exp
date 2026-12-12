@@ -65,6 +65,8 @@ resource-packs/ 经所有者批准、独立声明授权的跨项目运行时美�
 
 ## 当前案例
 
+- [回合制战斗的招式分级与敌方动作验收](case-studies/turn-based-combat-presentation.md)：区分共用特效、招式身份和真实命中，排查敌人只会普攻的问题。
+
 - [八章单机 RPG 的发行回归与素材复用](case-studies/pc-rpg-release-and-asset-reuse.md)涵盖跨章、存读档、战斗动作、抗性道具和发行资源核对。
 
 - [俯视角 RPG 地图制作经验](case-studies/rpg-map-production-lessons.md)：从地图生成、建筑遮挡、技能表现、动态怪物到 PC/手机联机 UI 的集中复盘。
