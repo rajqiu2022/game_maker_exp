@@ -65,6 +65,7 @@ resource-packs/ 经所有者批准、独立声明授权的跨项目运行时美�
 
 ## 当前案例
 
+- [主线等级校准与连战读档恢复](case-studies/rpg-growth-and-retry.md)：用分支奖励回放区分等级和阅历，按持久进度恢复中断的剧情战。
 - [回合制战斗的招式分级与敌方动作验收](case-studies/turn-based-combat-presentation.md)：区分共用特效、招式身份和真实命中，排查敌人只会普攻的问题。
 
 - [八章单机 RPG 的发行回归与素材复用](case-studies/pc-rpg-release-and-asset-reuse.md)涵盖跨章、存读档、战斗动作、抗性道具和发行资源核对。
