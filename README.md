@@ -65,6 +65,8 @@ resource-packs/ 经所有者批准、独立声明授权的跨项目运行时美�
 
 ## 当前案例
 
+- [敌人冲锋时变小、血条留在原地](case-studies/rpg-enemy-motion-and-hud.md)：按实际动作分组，分开检查人物比例、接地、技能身份与名牌跟随。
+- [营地读档、首领退场与双端验收](case-studies/rpg-camp-checkpoint-and-exit.md)：区分失败恢复点和手动进度，验证战后对白、配音与离场顺序。
 - [主线等级校准与连战读档恢复](case-studies/rpg-growth-and-retry.md)：用分支奖励回放区分等级和阅历，按持久进度恢复中断的剧情战。
 - [回合制战斗的招式分级与敌方动作验收](case-studies/turn-based-combat-presentation.md)：区分共用特效、招式身份和真实命中，排查敌人只会普攻的问题。
 
