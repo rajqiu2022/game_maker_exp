@@ -12,6 +12,7 @@
 | 布置城镇、渡口与桥市 | [聚落、河道与出入口制作手册](docs/map-production.md) | [封渡、过桥、进店的实测案例](case-studies/wuxia-settlements-and-waterways.md) |
 | 建筑遮挡角色，需要自动半透明 | [交互建筑与半透明遮挡](docs/building-occlusion.md) | [建筑遮挡模板](templates/building-occlusion.template.json)、[建筑检查表](checklists/building-interaction.md) |
 | 制作技能图标、动作、特效和音效 | [可配置技能表现系统](docs/skill-presentation.md) | [技能数值模板](templates/skill-definition.template.json)、[技能表现模板](templates/skill-presentation.template.json) |
+| 重制俯视角 RPG 的一个 3D 章节 | [模型、材质与动态炉火](docs/chapter-3d-production.md) | [整章实测复盘](case-studies/rpg-chapter-3d-remake.md)、[3D 发布检查表](checklists/chapter-3d-release.md) |
 | 制作角色或怪物动画 | [角色与怪物精灵管线](docs/character-monster-sprites.md) | [动画清单模板](templates/sprite-animation-manifest.template.json)、[精灵发布检查表](checklists/sprite-release.md) |
 | 制作背包、任务、武学、商店或战斗 HUD | [数据驱动游戏 UI 生产手册](docs/ui-production-playbook.md) | [UI 界面契约模板](templates/ui-screen-contract.template.json)、[UI 界面发布检查表](checklists/ui-screen-release.md) |
 | 同时支持 PC 和手机 | [跨平台 UI 与触控](docs/ui-cross-platform.md) | [UI 布局模板](templates/ui-layout-profile.template.json)、[手机 UI 检查表](checklists/ui-mobile-release.md) |
